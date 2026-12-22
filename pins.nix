@@ -203,16 +203,16 @@
   };
 
   nixpkgs = {
-    # NixOS 26.05 stable channel (26.05.15439.9aa1957a9779)
-    rev = "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9";
-    url = "https://github.com/NixOS/nixpkgs/archive/9aa1957a97793db1ac0df0b9f6a9d1da286a24f9.tar.gz";
-    sha256 = "0ylixxka8if69x4q3iyx35dmvxlvi8hfwmkv4mk8mcl43z3vjmlz";
+    # NixOS 26.05 stable channel (nixos-26.05 9412c2842aee)
+    rev = "9412c2842aee838d1bcee360844529da829c1c21";
+    url = "https://github.com/NixOS/nixpkgs/archive/9412c2842aee838d1bcee360844529da829c1c21.tar.gz";
+    sha256 = "1lj4r8w5ar37ph5zydb7abh5i88ily8bf1z78bj3n9f46xp6g48z";
   };
 
   nixosHardware = {
-    # microsoft/surface "stable" -> Surface-patched Linux 7.3.1
-    rev = "30df15cf202a5afb53eb10139ae6b8dc7ab2c920";
-    url = "https://github.com/NixOS/nixos-hardware/archive/30df15cf202a5afb53eb10139ae6b8dc7ab2c920.tar.gz";
-    sha256 = "1byzvh26yvvabh7xjpdx6j2fa731c7gg3zqcv55wkaxqzn8ci2pl";
+    # microsoft/surface "stable" -> Surface-patched Linux 7.3.10
+    rev = "aad6797258890a23f1199530403b552d09c75ac6";
+    url = "https://github.com/NixOS/nixos-hardware/archive/aad6797258890a23f1199530403b552d09c75ac6.tar.gz";
+    sha256 = "0a0nz271bz9h8c1ijafaviwxpl3jwwcm7dsy5dgjqbsfm0ia4fy6";
   };
 }
